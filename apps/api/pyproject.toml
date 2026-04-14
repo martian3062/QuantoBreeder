@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alpha-research-api"
+version = "0.1.0"
+description = "FastAPI research engine for a multi-factor alpha lab."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "duckdb>=1.2.0",
+  "fastapi>=0.115.0",
+  "httpx>=0.28.0",
+  "mlflow>=2.19.0",
+  "numpy>=1.26.0,<3",
+  "polars>=1.17.0",
+  "pydantic-settings>=2.7.0",
+  "supabase>=2.11.0",
+  "uvicorn[standard]>=0.34.0",
+  "vectorbt>=0.27.0",
+  "xgboost>=2.1.0",
+  "dune-client>=1.7.10,<2",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]
